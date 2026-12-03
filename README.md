@@ -34,10 +34,17 @@ WheelReverse 是一个 Windows 托盘小工具。它会识别你正在使用的�
 
 ## 下载与安装
 
-1. 前往本仓库的 **Releases** 页面，下载最新的 Windows x64 版本。
-2. 解压到任意目录，双击 `WheelReverse.exe`。
+本仓库的 **Releases** 提供两种 Windows x64 包：
+
+| 发布包 | 是否包含 .NET 运行时 | 适合谁 |
+| --- | --- | --- |
+| `WheelReverse-v1.0.4-win-x64-self-contained.zip` | 包含 .NET 9 运行时 | **推荐**，无需另外安装 .NET；文件较大 |
+| `WheelReverse-v1.0.4-win-x64-requires-dotnet9.zip` | 不包含 | 已经安装 .NET 9 Desktop Runtime 的用户；文件较小 |
+
+1. 从 Releases 下载适合的 zip。
+2. 解压到任意目录，双击 `WheelReverse.exe`。这是单文件发布包，不需要额外 DLL。
 3. Windows 会请求管理员权限，允许后程序会出现在系统托盘。
-4. 如果发布包不是自包含版本，需要先安装 [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0)。
+4. 只有 `requires-dotnet9` 版本需要先安装 [.NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0)。
 
 > 如果没有可用的预编译版本，可以按照 [开发与构建](docs/development.md) 自行构建。
 
@@ -46,17 +53,18 @@ WheelReverse 是一个 Windows 托盘小工具。它会识别你正在使用的�
 - Windows 10 2004+ 或 Windows 11
 - HID 鼠标或精密触控板（PS/2 等非 HID 设备不支持）
 - 管理员权限（写入设备注册表和重新加载设备需要）
+- 精简版需要 .NET 9 Desktop Runtime；自包含版无需额外运行时
 
 > 当前构建没有购买商业代码签名证书，首次运行时 Windows SmartScreen 可能提示未知发布者。建议只从本仓库的 Releases 下载，或者自行从源码构建。不要运行来源不明的可执行文件。
 
 ## 快速上手
 
-1. 启动程序，移动任意鼠标或触控板。右上角会显示当前活动设备，列表中对应的那一行会标记“使用中”。
+1. 启动程序，移动任意鼠标或触控板。右侧“当前活动设备”卡片会显示当前设备，列表中对应的那一行会标记“使用中”。
 2. 在设备行选择“标准”或“反向”。修改会自动保存。
 3. 保持“激活时自动应用配置”开启。切换鼠标时，程序会把对应方向写入该设备。
 4. 建议保持“写入后自动重新加载设备”开启。Windows 在 HID 设备加载时读取滚轮方向，重新加载会让修改立即生效；鼠标可能会短暂断开一下。
 5. 如果关闭了自动重新加载，可以点击设备行的“重新加载”，或重新插拔鼠标。
-6. 顶部“外观”可切换浅色/深色模式，选择会保存。
+6. 右侧“外观”卡片可切换浅色/深色模式，选择会保存。
 
 程序关闭窗口后会隐藏到系统托盘。需要完全退出时，右键托盘图标选择“退出”。
 
@@ -92,7 +100,7 @@ WheelReverse 需要管理员权限，因为它会：
 <details>
 <summary><strong>修改后没有生效怎么办？</strong></summary>
 
-1. 确认程序以管理员身份运行（右上角应显示“管理员”）。
+1. 确认程序以管理员身份运行（右侧当前活动设备卡片上应显示“管理员”）。
 2. 点击设备行的“应用”，再点击“重新加载”。
 3. 如果仍然无效，重新插拔该鼠标，或重启系统。
 4. 检查设备是否支持 HID `FlipFlopWheel`；PS/2、部分厂商专有驱动和非 HID 设备无法使用。
