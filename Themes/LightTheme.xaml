@@ -1,0 +1,40 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="BackgroundBrush" Color="#F5F7FA" />
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFF" />
+    <SolidColorBrush x:Key="SurfaceSubtleBrush" Color="#F8FAFC" />
+    <SolidColorBrush x:Key="BorderBrush" Color="#E2E8F0" />
+    <SolidColorBrush x:Key="BorderStrongBrush" Color="#CBD5E1" />
+
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#0F172A" />
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#475569" />
+    <SolidColorBrush x:Key="TextMutedBrush" Color="#64748B" />
+    <SolidColorBrush x:Key="TextOnAccentBrush" Color="#FFFFFF" />
+
+    <SolidColorBrush x:Key="AccentBrush" Color="#0F766E" />
+    <SolidColorBrush x:Key="AccentStrongBrush" Color="#115E59" />
+    <SolidColorBrush x:Key="AccentDimBrush" Color="#E6FFFA" />
+    <SolidColorBrush x:Key="AccentSoftBrush" Color="#F0FDFA" />
+    <SolidColorBrush x:Key="AccentBorderBrush" Color="#99F6E4" />
+
+    <SolidColorBrush x:Key="SuccessBrush" Color="#059669" />
+    <SolidColorBrush x:Key="SuccessSoftBrush" Color="#ECFDF5" />
+    <SolidColorBrush x:Key="SuccessBorderBrush" Color="#A7F3D0" />
+    <SolidColorBrush x:Key="SuccessTextBrush" Color="#047857" />
+
+    <SolidColorBrush x:Key="WarningBrush" Color="#D97706" />
+    <SolidColorBrush x:Key="WarningSoftBrush" Color="#FFFBEB" />
+    <SolidColorBrush x:Key="WarningBorderBrush" Color="#FDE68A" />
+    <SolidColorBrush x:Key="WarningTextBrush" Color="#92400E" />
+
+    <SolidColorBrush x:Key="DangerBrush" Color="#DC2626" />
+    <SolidColorBrush x:Key="DangerSoftBrush" Color="#FEF2F2" />
+    <SolidColorBrush x:Key="DangerBorderBrush" Color="#FECACA" />
+    <SolidColorBrush x:Key="DangerTextBrush" Color="#B91C1C" />
+
+    <SolidColorBrush x:Key="ButtonHoverBackgroundBrush" Color="#F8FAFC" />
+    <SolidColorBrush x:Key="ButtonHoverBorderBrush" Color="#94A3B8" />
+    <SolidColorBrush x:Key="ButtonPressedBackgroundBrush" Color="#F1F5F9" />
+    <SolidColorBrush x:Key="PrimaryButtonPressedBrush" Color="#0B4F49" />
+    <SolidColorBrush x:Key="ToggleThumbBrush" Color="#FFFFFF" />
+</ResourceDictionary>

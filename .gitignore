@@ -1,0 +1,54 @@
+# Build output
+bin/
+obj/
+publish/
+artifacts/
+release-assets/
+*.binlog
+*.log
+*.tmp
+
+# IDE / editor local state
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local runtime configuration and diagnostics
+config.json
+config.local.json
+*diagnose*.txt
+*.dmp
+*.mdmp
+*.hdmp
+*.wer
+*.bak
+*.orig
+*.rej
+TestResults/
+coverage/
+*.trx
+
+# Packages and test output
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Secrets and signing material — never commit these
+.env
+.env.local
+.env.*.local
+secrets.json
+appsettings.Local.json
+*.pfx
+*.snk
